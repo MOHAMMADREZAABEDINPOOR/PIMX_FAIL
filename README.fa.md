@@ -1,174 +1,75 @@
-<div align="center">
-
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX FAIL: an archive of startup towers with a recovery path" />
-
-**[English](README.md) · [فارسی](README.fa.md)**
-
-</div>
-
 <div dir="rtl">
 
-# 📉 PIMX FAIL
+<!-- PIMX README · PIMX_FAIL · generated, ink-night theme -->
+<p align="center">
+  <a href="https://pimxfail.pages.dev"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="PIMX FAIL: آرشیو استارتاپ‌هایی که به مقصد نرسیدن."/></a>
+</p>
+<p align="center">
+  <a href="https://pimxfail.pages.dev"><img src="assets/pimx-readme/btn-live.fa.svg" height="52" alt="باز کردن آرشیو"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_FAIL"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-آرشیو قابل جست‌وجوی استارتاپ‌های شکست‌خورده با داستان شرکت‌ها، درس‌های شکست، طرح‌های فنی و تحلیل اختیاری با Gemini.
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="فهرست آرشیو"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_FAIL) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [بنر ثابت](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/02-numbers.fa.svg" width="100%" alt="آرشیو در هشت عدد"/></p>
 
-| نمای کلی | جزئیات |
-|:---|:---|
-| 📉 تجربه | برنامه وب / تجربه مرورگری |
-| 🧰 فناوری | `React` · `Vite` · `TypeScript` · `Express` |
-| 🌐 زبان راهنما | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/03-story.fa.svg" width="100%" alt="از اون‌هایی که متوقف شدن یاد بگیر"/></p>
 
-[✨ امکانات](#امکانات) · [🚀 شروع کار](#شروع-کار) · [⚙️ تنظیمات](#تنظیمات) · [🌍 استقرار](#استقرار)
+<p align="center"><img src="assets/pimx-readme/04-casefile.fa.svg" width="100%" alt="یک پرونده رو باز کن"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/05-spotlight.fa.svg" width="100%" alt="کاتالوگ صادق"/></p>
 
-<a id="امکانات"></a>
+<p align="center"><img src="assets/pimx-readme/06-features.fa.svg" width="100%" alt="ابزارهایی برای کندوکاو"/></p>
 
-## ✨ امکانات
+<p align="center"><img src="assets/pimx-readme/07-spotlight.fa.svg" width="100%" alt="مرور ۱۶۹۱ داستان"/></p>
 
-| بخش | قابلیت موجود |
-|:---|:---|
-| ⚡ روند کار | فیلتر استارتاپ‌ها و مشاهده مطالعه موردی هر شرکت |
-| ⭐ مجموعه | ذخیره علاقه‌مندی‌ها و پوسته در مرورگر |
-| ⚡ روند کار | مشاهده طرح‌های فنی و داده ساخت‌یافته شرکت‌ها |
-| 🧠 هوشمندی | API تحلیل اختیاری و آمار بازدید |
+<p align="center"><img src="assets/pimx-readme/08-flow.fa.svg" width="100%" alt="سرور کوچیک"/></p>
 
-<a id="پشته-فنی"></a>
+<p align="center"><img src="assets/pimx-readme/09-pipeline.fa.svg" width="100%" alt="پرونده‌ها چطور وارد می‌شن"/></p>
 
-## 🧰 پشته فنی
+<p align="center"><img src="assets/pimx-readme/10-config.fa.svg" width="100%" alt="تنظیماتی که می‌خونه"/></p>
 
-| ابزار | نسخه یا منبع |
-|---|---|
-| React | `^19.0.1` |
-| Vite | `^6.2.3` |
-| TypeScript | `~5.8.2` |
-| Express | `^4.21.2` |
-| Motion | `^12.23.24` |
-| Tailwind CSS | `^4.1.14` |
+<a id="run-locally"></a>
 
-<a id="شروع-کار"></a>
-
-## 🚀 شروع کار
-
-Node.js 22.12 یا بالاتر و مدیر پکیج مشخص‌شده در package.json. نسخه وابستگی‌ها را مطابق فایل قفل نصب کنید.
+<p align="center"><img src="assets/pimx-readme/11-quick.fa.svg" width="100%" alt="اجرا روی سیستم خودت"/></p>
 
 <div dir="ltr">
 
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_FAIL.git
 cd PIMX_FAIL
-
 npm ci
 npm run dev
+# http://localhost:3000
+npm run lint && npm run audit-data
 ```
 
 </div>
 
-<a id="تنظیمات"></a>
+<p align="center"><img src="assets/pimx-readme/12-features.fa.svg" width="100%" alt="هشت آزمون مرورگر"/></p>
 
-## ⚙️ تنظیمات
+<p align="center"><img src="assets/pimx-readme/13-limits.fa.svg" width="100%" alt="قبل از استناد این رو بخون"/></p>
 
-کلیدهای زیر از فایل نمونه یا کد استخراج شده‌اند؛ همه الزاماً اجباری نیستند. مقدار و پیش‌فرض را در همان فایل بررسی و اسرار را فقط در محیط محلی یا هاست تنظیم کنید.
+<p align="center"><img src="assets/pimx-readme/14-faq.fa.svg" width="100%" alt="قبل از شروع کندوکاو"/></p>
 
-| نام | کاربرد |
-|---|---|
-| `APP_URL` | تنظیم برنامه؛ تعریف را در منبع بررسی کنید |
-| `GEMINI_API_KEY` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `PORT` | تنظیم برنامه؛ تعریف را در منبع بررسی کنید |
+<p align="center"><img src="assets/pimx-readme/15-timeline.fa.svg" width="100%" alt="از پورتفولیو تا آرشیو"/></p>
 
-اتصال‌های میزبانی: `VISIT_KV`.
+<p align="center"><img src="assets/pimx-readme/16-related.fa.svg" width="100%" alt="کارهای دیگه‌ی PIMX"/></p>
 
-<a id="استفاده"></a>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX AGENT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="PIMX ELTEX"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL"><img src="assets/pimx-readme/btn-rel2.fa.svg" height="46" alt="PIMX PORTAL"/></a>
+</p>
 
-## 🎯 استفاده
+<p align="center"><img src="assets/pimx-readme/17-credits.fa.svg" width="100%" alt="ساخته‌شده با"/></p>
 
-فهرست را مرور و با دسته‌بندی‌های موجود فیلتر کنید؛ سپس صفحه جزئیات شرکت را باز کنید. برای تحلیل متصل به سرویس، `GEMINI_API_KEY` را در سرور تنظیم کنید.
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-<a id="ساختار-پروژه"></a>
-
-## 🗂️ ساختار پروژه
-
-| مسیر | نقش |
-|---|---|
-| [`assets/`](assets/) | فایل برند، رسانه و README |
-| [`scripts/`](scripts/) | ابزار توسعه و نگهداری |
-| [`src/`](src/) | کد برنامه |
-| [`index.html`](index.html) | فایل ورودی یا تنظیم پروژه |
-| [`metadata.json`](metadata.json) | فایل ورودی یا تنظیم پروژه |
-| [`package.json`](package.json) | فایل ورودی یا تنظیم پروژه |
-| [`tsconfig.json`](tsconfig.json) | فایل ورودی یا تنظیم پروژه |
-| [`wrangler.toml`](wrangler.toml) | فایل ورودی یا تنظیم پروژه |
-
-<a id="فرمان‌ها-و-بررسی"></a>
-
-## 🧪 فرمان‌ها و بررسی
-
-| فرمان | کاربرد |
-|:---|:---|
-| `npm run dev` | 🧑‍💻 سرور توسعه |
-| `npm run build` | 📦 ساخت نسخه انتشار |
-| `npm run start` | ▶️ سرور برنامه |
-| `npm run preview` | 👀 پیش‌نمایش خروجی |
-| `npm run lint` | 🧹 بررسی سبک کد |
-
-<div dir="ltr">
-
-```bash
-npm run dev
-npm run build
-npm run start
-npm run preview
-npm run lint
-```
-
-</div>
-
-این‌ها فرمان‌های موجود در package.json هستند؛ فهرست بالا گزارش اجرای آزمون نیست. فرمان تست ممکن است مرورگر، سرویس یا دیتابیس آماده بخواهد.
-
-<a id="استقرار"></a>
-
-## 🌍 استقرار
-
-خروجی build را مطابق معماری منتشر کنید: پروژه دارای server به فرایند Node نیاز دارد؛ رابط Vite استاتیک می‌تواند از dist میزبانی شود. توابع Pages، KV یا D1 به تنظیم مستقل نیاز دارند.
-
-<a id="محدودیت‌ها"></a>
-
-## 📌 محدودیت‌ها
-
-اطلاعات آرشیو محتوای پژوهشی است و سوابق حسابرسی‌شده تجاری محسوب نمی‌شود. تحلیل جایگزین با قواعد محلی ساخته می‌شود. تعدادی از اسکریپت‌های نگهداری فهرست در این نسخه وجود ندارند.
-
-<a id="رفع-مشکل"></a>
-
-## 🛠️ رفع مشکل
-
-- پکیج غایب: وابستگی را با مدیر پکیج پروژه نصب کنید.
-- خطای API یا شبکه: آدرس، سرویس و اتصال میزبانی را بررسی کنید.
-- فایل قدیمی: در صورت وجود اسکریپت ساخت، build و کش مرورگر را تازه کنید.
-
-<a id="مشارکت"></a>
-
-## 🤝 مشارکت
-
-برای تغییر، شاخه مستقل بسازید، رفتار فعلی را بررسی کنید و توضیح روشن همراه تغییر بفرستید. اطلاعات خصوصی، خروجی build و دیتابیس محلی را commit نکنید.
-
-<a id="مجوز"></a>
-
-## 📄 مجوز
-
-فایل مجوز در این نسخه موجود نیست. نمایش عمومی کد به‌تنهایی مجوز استفاده مجدد نیست؛ برای شرایط استفاده با مالک مخزن هماهنگ کنید.
-
----
-
-ساخته‌شده در مجموعه **PIMX** · مستندات فارسی و انگلیسی.
-
----
-
-<div align="center">
-
-📉 **PIMX FAIL** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
 </div>

@@ -1,162 +1,67 @@
-<div align="center">
+<!-- PIMX README · PIMX_FAIL · generated, ink-night theme -->
+<p align="center">
+  <a href="https://pimxfail.pages.dev"><img src="assets/pimx-readme/hero.svg" width="100%" alt="PIMX FAIL: An archive of startups that didn&#x27;t make it."/></a>
+</p>
+<p align="center">
+  <a href="https://pimxfail.pages.dev"><img src="assets/pimx-readme/btn-live.svg" height="52" alt="OPEN THE ARCHIVE"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_FAIL"><img src="assets/pimx-readme/btn-x0.svg" height="52" alt="SOURCE"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
 
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX FAIL: an archive of startup towers with a recovery path" />
+<p align="center"><img src="assets/pimx-readme/01-toc.svg" width="100%" alt="index of the archive"/></p>
 
-**[English](README.md) · [فارسی](README.fa.md)**
+<p align="center"><img src="assets/pimx-readme/02-numbers.svg" width="100%" alt="the archive in eight numbers"/></p>
 
-</div>
+<p align="center"><img src="assets/pimx-readme/03-story.svg" width="100%" alt="study the ones that stopped"/></p>
 
-# 📉 PIMX FAIL
+<p align="center"><img src="assets/pimx-readme/04-casefile.svg" width="100%" alt="open a case file"/></p>
 
-A searchable archive of failed startups with company stories, failure lessons, technical blueprints and an optional Gemini analysis endpoint.
+<p align="center"><img src="assets/pimx-readme/05-spotlight.svg" width="100%" alt="the honest catalog"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_FAIL) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [Static artwork](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/06-features.svg" width="100%" alt="tools for digging"/></p>
 
-| At a glance | Details |
-|:---|:---|
-| 📉 Experience | Web application / browser experience |
-| 🧰 Built with | `React` · `Vite` · `TypeScript` · `Express` |
-| 🌐 Documentation | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/07-spotlight.svg" width="100%" alt="browsing 1,691 stories"/></p>
 
-[✨ Features](#features) · [🚀 Getting started](#getting-started) · [⚙️ Configuration](#configuration) · [🌍 Deployment](#deployment)
+<p align="center"><img src="assets/pimx-readme/08-flow.svg" width="100%" alt="the small server"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/09-pipeline.svg" width="100%" alt="how records get in"/></p>
 
-<a id="features"></a>
+<p align="center"><img src="assets/pimx-readme/10-config.svg" width="100%" alt="settings it reads"/></p>
 
-## ✨ Features
+<a id="run-locally"></a>
 
-| Area | Included capability |
-|:---|:---|
-| ⚡ Workflow | Filter startups and open individual case studies |
-| ⭐ Collection | Bookmark cases and retain theme preferences locally |
-| ⚡ Workflow | Explore technical blueprints and structured startup data |
-| 🧠 Intelligence | Optional analysis API and visitor analytics |
+<p align="center"><img src="assets/pimx-readme/11-quick.svg" width="100%" alt="run it locally"/></p>
 
-<a id="stack"></a>
-
-## 🧰 Stack
-
-| Tool | Version / source |
-|---|---|
-| React | `^19.0.1` |
-| Vite | `^6.2.3` |
-| TypeScript | `~5.8.2` |
-| Express | `^4.21.2` |
-| Motion | `^12.23.24` |
-| Tailwind CSS | `^4.1.14` |
-
-<a id="getting-started"></a>
-
-## 🚀 Getting started
-
-Node.js 22.12+ and the package manager declared in package.json. Install dependencies from the checked-in lockfile where available.
-
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_FAIL.git
 cd PIMX_FAIL
-
 npm ci
 npm run dev
+# http://localhost:3000
+npm run lint && npm run audit-data
 ```
 
-<a id="configuration"></a>
+<p align="center"><img src="assets/pimx-readme/12-features.svg" width="100%" alt="eight browser tests"/></p>
 
-## ⚙️ Configuration
+<p align="center"><img src="assets/pimx-readme/13-limits.svg" width="100%" alt="read this before citing it"/></p>
 
-These names are found in the example configuration or source; not all are required. Check their defaults/usage in those files and supply secrets only in your local or hosting environment.
+<p align="center"><img src="assets/pimx-readme/14-faq.svg" width="100%" alt="before you dig in"/></p>
 
-| Name | Role |
-|---|---|
-| `APP_URL` | Application setting; inspect its definition |
-| `GEMINI_API_KEY` | Credential/connection setting; keep private |
-| `PORT` | Application setting; inspect its definition |
+<p align="center"><img src="assets/pimx-readme/15-timeline.svg" width="100%" alt="from portfolio to archive"/></p>
 
-Hosting bindings: `VISIT_KV`.
+<p align="center"><img src="assets/pimx-readme/16-related.svg" width="100%" alt="more from PIMX"/></p>
 
-<a id="usage"></a>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT"><img src="assets/pimx-readme/btn-rel0.svg" height="46" alt="PIMX AGENT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX"><img src="assets/pimx-readme/btn-rel1.svg" height="46" alt="PIMX ELTEX"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL"><img src="assets/pimx-readme/btn-rel2.svg" height="46" alt="PIMX PORTAL"/></a>
+</p>
 
-## 🎯 Usage
+<p align="center"><img src="assets/pimx-readme/17-credits.svg" width="100%" alt="built with"/></p>
 
-Browse the catalog, filter by available categories and open a startup detail page. Add `GEMINI_API_KEY` on the server to enable provider-backed analysis.
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.svg" width="100%" alt="Part of the PIMX family"/></a></p>
 
-<a id="project-structure"></a>
-
-## 🗂️ Project structure
-
-| Path | Role |
-|---|---|
-| [`assets/`](assets/) | Brand/media/README assets |
-| [`scripts/`](scripts/) | Development and maintenance utilities |
-| [`src/`](src/) | Application source |
-| [`index.html`](index.html) | Project entry/configuration file |
-| [`metadata.json`](metadata.json) | Project entry/configuration file |
-| [`package.json`](package.json) | Project entry/configuration file |
-| [`tsconfig.json`](tsconfig.json) | Project entry/configuration file |
-| [`wrangler.toml`](wrangler.toml) | Project entry/configuration file |
-
-<a id="commands-and-checks"></a>
-
-## 🧪 Commands and checks
-
-| Command | Purpose |
-|:---|:---|
-| `npm run dev` | 🧑‍💻 Development server |
-| `npm run build` | 📦 Production build |
-| `npm run start` | ▶️ Application server |
-| `npm run preview` | 👀 Preview a build |
-| `npm run lint` | 🧹 Lint source |
-
-```bash
-npm run dev
-npm run build
-npm run start
-npm run preview
-npm run lint
-```
-
-These commands are declared in package.json; the list is not a test execution report. Test commands may need a browser, service or prepared database.
-
-<a id="deployment"></a>
-
-## 🌍 Deployment
-
-Deploy the build according to its architecture: server-backed projects need a Node process; static Vite frontends can host dist. Pages functions, KV or D1 require separate configuration.
-
-<a id="limitations"></a>
-
-## 📌 Limitations
-
-Catalog entries are research material, not audited business records. Fallback analysis is generated by local rules. Some catalog-maintenance scripts referenced by package.json are absent from this snapshot.
-
-<a id="troubleshooting"></a>
-
-## 🛠️ Troubleshooting
-
-- Missing packages: install dependencies using the project’s package manager.
-- API/network failure: check the configured origin, provider and hosting bindings.
-- Old assets: rebuild when a build script exists, then clear the browser cache.
-
-<a id="contributing"></a>
-
-## 🤝 Contributing
-
-Create a focused branch, verify the affected behavior and explain the change clearly. Keep private data, build outputs and local databases out of commits.
-
-<a id="license"></a>
-
-## 📄 License
-
-No repository-level license file is included in this snapshot. Public visibility alone does not grant reuse rights; contact the repository owner for terms.
-
----
-
-Part of **PIMX** · Documentation in English and Persian.
-
----
-
-<div align="center">
-
-📉 **PIMX FAIL** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.svg" height="52" alt="PIMX"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
